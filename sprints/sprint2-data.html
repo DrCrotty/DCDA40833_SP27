@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprint 2: Data and statistics | DCDA 40833 Senior Capstone</title>
+  <meta name="description" content="Sprint 2: Data and statistics for DCDA 40833, the Digital Culture and Data Analytics senior capstone at TCU.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/course.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <section class="name"><a href="../index.html">DCDA 40833 <strong>Capstone</strong></a></section>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../start.html">Before Class</a></li>
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="../index.html#sprints" class="active">Sprints</a></li>
+          <li><a href="../portfolio.html">Portfolio</a></li>
+          <li><a href="../project.html">Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="course-hero">
+    <div class="course-hero-content">
+      <span class="course-code">SPRINT 2</span>
+      <h1>Data and Statistics</h1>
+      <p class="course-meta"><span>February 2 and 4</span><span>Chart due Wednesday night</span></p>
+    </div>
+  </div>
+
+  <nav class="course-nav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#brief">The brief</a></li>
+        <li><a href="#prep">Before Tuesday</a></li>
+        <li><a href="#tuesday">Tuesday</a></li>
+        <li><a href="#shelf">Data shelf</a></li>
+        <li><a href="#thursday">Thursday</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="content course-content">
+    <div class="container">
+
+      <section id="brief" class="course-section">
+        <h2>The brief</h2>
+        <p class="lead">One dataset, one claim, one chart.</p>
+        <p>State a claim, test it with a statistical method you can explain, and make a single chart that carries it. Use whatever tool you like: your AI assistant with Python or R, Tableau Public, a spreadsheet, or JavaScript.</p>
+        <div class="course-info-grid">
+          <div class="info-card"><h4>The title states the claim</h4><p>Write "Men's front pockets are deeper," not "Pocket size by brand."</p></div>
+          <div class="info-card"><h4>The statistic is on the chart</h4><p>Put the number that supports your claim where the reader will see it.</p></div>
+          <div class="info-card"><h4>The source is shown</h4><p>Say where the data came from and what years it covers.</p></div>
+        </div>
+      </section>
+
+      <section id="prep" class="course-section">
+        <h2>Before Tuesday</h2>
+        <ol>
+          <li>Choose a dataset from <a href="#shelf">the shelf</a>, or bring your own. If you bring your own, it has to be open and ready to use before class.</li>
+          <li>Open it and look. What is one row? What is missing? What are the units?</li>
+          <li>Write down one claim you expect to be true, before you test it.</li>
+        </ol>
+        <p>You will need the whole session to build, so do not leave this for class.</p>
+      </section>
+
+      <section id="tuesday" class="course-section">
+        <h2>Tuesday: hand first, then build</h2>
+        <p>Start on paper. Sketch the chart you would expect to see if you are right, and the one you would see if you are wrong.</p>
+        <p>Then pick a method. Two kinds cover almost every question on the shelf.</p>
+        <div class="schedule-table-wrapper"><table class="schedule-table">
+          <thead><tr><th>Your question</th><th>Method</th><th>Report</th></tr></thead>
+          <tbody>
+            <tr><td>Is this group different from that one?</td><td>Compare means or medians, or compare percentages</td><td>The size of the difference, and how many cases are in each group</td></tr>
+            <tr><td>Do these two things rise and fall together?</td><td>Correlation, with a scatterplot first</td><td><em>r</em>, the number of cases, and any points that drive the result</td></tr>
+          </tbody>
+        </table></div>
+        <p>Now build it with AI, and check it. Recompute your main number a second way, such as in a spreadsheet, before you put it on a chart.</p>
+        <div class="callout"><strong>Due Wednesday, February 3, 11:59 pm:</strong> your exported chart image, submitted in D2L.</div>
+      </section>
+
+      <section id="shelf" class="course-section">
+        <h2>The data shelf</h2>
+        <p>These files are cleaned up and ready to open. The questions are starting points, so change them or ask your own.</p>
+        <div class="schedule-table-wrapper"><table class="schedule-table">
+          <thead><tr><th>Theme</th><th>A question to start from</th><th>File</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>Careers</td><td>Do majors with more women pay less?</td><td><a href="../data/recent_grads_student.csv" download>recent_grads</a></td><td><a href="https://github.com/fivethirtyeight/data/tree/master/college-majors">FiveThirtyEight</a>, from the American Community Survey, 2010 to 2012</td></tr>
+            <tr><td>Diet</td><td>Are fast-food salads lower in sodium than other items?</td><td><a href="../data/fastfood_student.csv" download>fastfood</a></td><td><a href="https://fastfoodnutrition.org/">fastfoodnutrition.org</a>, via TidyTuesday</td></tr>
+            <tr><td>Diet</td><td>Does more sugar go with more caffeine?</td><td><a href="../data/starbucks_grande_student.csv" download>starbucks_grande</a></td><td><a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-12-21">TidyTuesday</a>, grande drinks only</td></tr>
+            <tr><td>Fashion</td><td>How much bigger are the pockets on men's jeans?</td><td><a href="../data/pockets_measurements_student.csv" download>pockets_measurements</a></td><td><a href="https://pudding.cool/2018/08/pockets/">The Pudding</a>, 2018</td></tr>
+            <tr><td>Fashion</td><td>Whose skin tones do foundation lines serve?</td><td><a href="../data/foundation_shades_student.csv" download>foundation_shades</a></td><td><a href="https://pudding.cool/2018/06/makeup-shades/">The Pudding</a>, 2018</td></tr>
+            <tr><td>Film</td><td>Do films that pass the Bechdel test earn less?</td><td><a href="../data/bechdel_movies_student.csv" download>bechdel_movies</a></td><td><a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-03-09">TidyTuesday</a>, from Bechdeltest.com and FiveThirtyEight</td></tr>
+            <tr><td>Art</td><td>Has MoMA's share of paintings by women changed?</td><td><a href="../data/moma_paintings_student.csv" download>moma_paintings</a></td><td><a href="https://github.com/MuseumofModernArt/collection">Museum of Modern Art</a></td></tr>
+            <tr><td>Social media</td><td>Do heavy social media users report more sadness?</td><td><a href="../data/cdc_yrbs_2023_sample_student.csv" download>cdc_yrbs_2023_sample</a></td><td><a href="https://www.cdc.gov/yrbs/data/index.html">CDC Youth Risk Behavior Survey</a>, 2023, random sample of 5,000</td></tr>
+            <tr><td>Sports</td><td>How far apart are men's and women's basketball budgets?</td><td><a href="../data/college_basketball_budgets_2019_student.csv" download>college_basketball_budgets_2019</a></td><td><a href="https://ope.ed.gov/athletics/">Equity in Athletics Data Analysis</a>, 2019</td></tr>
+            <tr><td>Travel</td><td>How much more does an entire home cost than a private room?</td><td><a href="../data/airbnb_fort_worth_student.csv" download>airbnb_fort_worth</a></td><td><a href="https://insideairbnb.com/">Inside Airbnb</a>, Fort Worth</td></tr>
+          </tbody>
+        </table></div>
+        <div class="callout"><strong>Read before you claim.</strong> A pattern in these files is not proof of a cause. The CDC sample leaves out the survey weights, so describe the students in the file and not all U.S. teenagers. Airbnb prices are what hosts ask, not what guests pay.</div>
+        <p>Need help with the software? Try <a href="https://public.tableau.com/app/learn/how-to-videos">Tableau's how-to videos</a>. More places to find data are on the <a href="../resources.html#data">resources page</a>.</p>
+      </section>
+
+      <section id="thursday" class="course-section">
+        <h2>Thursday: show and critique</h2>
+        <p>Your chart goes up without comment. Classmates write down what they think it claims. Then you tell us your claim, your method, and one reason a skeptic might give for doubting it.</p>
+        <p>If what they wrote does not match what you meant, you have found your revision.</p>
+      </section>
+
+      <section id="portfolio" class="course-section">
+        <h2>For your portfolio</h2>
+        <p>Add the chart, your claim, two or three sentences on your method in plain language, and what the result does <em>not</em> show.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <h4>Course</h4>
+        <p>DCDA 40833: Senior Capstone<br>Digital Culture and Data Analytics<br>Texas Christian University, Spring 2027</p>
+      </div>
+      <div>
+        <h4>Instructors</h4>
+        <p>Hannah Jorgensen, English<br>Sean Crotty, Geography<br><a href="mailto:sean.crotty@tcu.edu">sean.crotty@tcu.edu</a></p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul class="footer-links">
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="https://tcu-dcda.github.io/DCDA40833_SP26/">Spring 2026 course site</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">Some materials are adapted from the Spring 2026 course by Curt Rode and Sean Crotty.</div>
+    </div>
+  </footer>
+</body>
+</html>

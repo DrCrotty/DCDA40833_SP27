@@ -1,0 +1,335 @@
+﻿product_name,size,milk,whip,serv_size_m_l,calories,total_fat_g,saturated_fat_g,trans_fat_g,cholesterol_mg,sodium_mg,total_carbs_g,fiber_g,sugar_g,caffeine_mg
+brewed coffee - dark roast,grande,None,No,473,5,0.1,0,0,0,10,0,0,0,260
+brewed coffee - decaf pike place roast,grande,None,No,473,5,0.1,0,0,0,10,0,0,0,25
+brewed coffee - medium roast,grande,None,No,473,5,0.1,0,0,0,5,0,0,0,310
+brewed coffee - True North Blend Blonde roast,grande,None,No,473,5,0.1,0,0,0,5,0,0,0,360
+Caffè Misto,grande,Nonfat,No,473,70,0.2,0.1,0,5,90,10,0,10,150
+Caffè Misto,grande,2%,No,473,110,4,2,0.1,15,100,10,0,10,150
+Caffè Misto,grande,Whole,No,473,130,7,4,0.2,20,95,10,0,10,150
+Caffè Misto,grande,Soy,No,473,80,3,0.4,0,0,80,6,1,5,150
+Caffè Misto,grande,Coconut,No,473,70,4.5,4.5,0,0,90,7,0,7,150
+Clover Brewed Coffee - Dark Roast,grande,None,No,473,10,0,0,0,0,10,0,0,0,380
+Clover Brewed Coffee -  Light Roast,grande,None,No,473,10,0,0,0,0,10,0,0,0,340
+Clover Brewed Coffee - Medium Roast,grande,None,No,473,10,0,0,0,0,10,0,0,0,375
+Iced Coffee,grande,None,No,473,80,0.1,0,0,0,10,20,0,20,165
+Iced Coffee with milk,grande,Nonfat,No,473,100,0.1,0,0,0,35,23,0,23,125
+Iced Coffee with milk,grande,2%,No,473,110,1.5,1,0.1,5,40,23,0,23,125
+Iced Coffee with milk,grande,Whole,No,473,120,2,1,0.1,5,35,23,0,23,125
+Iced Coffee with milk,grande,Soy,No,473,110,1,0.1,0,0,35,22,0,21,125
+Iced Coffee with milk,grande,Coconut,No,473,100,1.5,1.5,0,0,35,22,0,22,150
+Cold Brewed Coffee,grande,None,No,473,3,0,0,0,0,15,0,0,0,200
+Vanilla Sweet Cream Cold Brew,grande,None,No,473,110,6,3.5,0.2,20,25,14,0,14,185
+Espresso - Caffè Americano,grande,None,No,473,15,0,0,0,0,15,1,0,0,225
+Espresso - Iced Caffè Americano,grande,None,No,473,15,0,0,0,0,15,3,0,0,225
+Caffè Latte,grande,Nonfat,No,473,130,0.3,0.2,0,5,150,19,0,18,150
+Caffè Latte,grande,2%,No,473,190,7,4.5,0.3,30,170,19,0,17,150
+Caffè Latte,grande,Whole,No,473,230,11,7,0.3,35,150,19,0,17,150
+Caffè Latte,grande,Soy,No,473,150,5,0.5,0,0,130,13,1,8,150
+Caffè Latte,grande,Coconut,No,473,140,8,8,0,0,150,14,0,12,150
+Iced Caffè Latte,grande,Nonfat,No,473,90,0.2,0.1,0,5,105,13,0,11,150
+Iced Caffè Latte,grande,2%,No,473,130,4.5,2.5,0.1,20,115,13,0,11,150
+Iced Caffè Latte,grande,Whole,No,473,150,7,4.5,0.2,25,105,13,0,11,150
+Iced Caffè Latte,grande,Soy,No,473,100,3.5,0.5,0,0,95,9,1,5,150
+Iced Caffè Latte,grande,Coconut,No,473,90,5,5,0,0,105,10,0,8,150
+Caffè Mocha,grande,Nonfat,No,473,250,2.5,1.5,0,5,125,42,4,34,175
+Caffè Mocha,grande,Nonfat,Yes,473,320,10,6,0.2,30,135,44,4,36,175
+Caffè Mocha,grande,2%,No,473,290,8,5,0.2,25,140,42,4,34,175
+Caffè Mocha,grande,2%,Yes,473,360,15,9,0.5,50,150,44,4,35,175
+Caffè Mocha,grande,Whole,No,473,330,12,7,0.3,30,130,42,4,34,175
+Caffè Mocha,grande,Whole,Yes,473,400,19,11,0.5,55,135,44,4,35,175
+Caffè Mocha,grande,Soy,No,473,260,7,2,0,0,110,37,5,26,175
+Caffè Mocha,grande,Soy,Yes,473,330,14,6,0.2,25,115,39,5,28,175
+Caffè Mocha,grande,Coconut,No,473,250,9,8,0,0,130,38,4,30,175
+Caffè Mocha,grande,Coconut,Yes,473,320,16,12,0.2,25,135,40,4,32,175
+Iced Caffè Mocha,grande,Nonfat,No,473,200,2.5,1.5,0,5,80,36,4,28,175
+Iced Caffè Mocha,grande,Nonfat,Yes,473,320,14,8,0.3,45,90,40,4,30,175
+Iced Caffè Mocha,grande,2%,No,473,230,6,3.5,0.1,15,90,36,4,28,175
+Iced Caffè Mocha,grande,2%,Yes,473,350,17,11,0.5,55,100,39,4,30,175
+Iced Caffè Mocha,grande,Whole,No,473,250,8,4.5,0.2,15,80,36,4,28,175
+Iced Caffè Mocha,grande,Whole,Yes,473,360,19,12,0.5,60,95,39,4,30,175
+Iced Caffè Mocha,grande,Soy,No,473,210,5,2,0,0,75,33,5,24,175
+Iced Caffè Mocha,grande,Soy,Yes,473,330,16,9,0.3,40,85,37,5,26,175
+Iced Caffè Mocha,grande,Coconut,No,473,210,6,5,0,0,80,34,4,26,175
+Iced Caffè Mocha,grande,Coconut,Yes,473,320,18,12,0.3,40,95,37,4,29,175
+Cappuccino,grande,Nonfat,No,473,80,0.2,0.1,0,5,90,12,0,10,150
+Cappuccino,grande,2%,No,473,120,4,2,0.1,15,100,12,0,10,150
+Cappuccino,grande,Whole,No,473,140,7,4,0.2,20,90,12,0,10,150
+Cappuccino,grande,Soy,No,473,100,3.5,0.4,0,0,80,9,1,5,150
+Cappuccino,grande,Coconut,No,473,130,8,8,0,0,150,14,0,12,150
+Caramel Macchiato,grande,Nonfat,No,473,200,1.5,1,0,10,135,36,0,34,150
+Caramel Macchiato,grande,2%,No,473,250,7,4.5,0.2,25,150,35,0,33,150
+Caramel Macchiato,grande,Whole,No,473,280,11,6,0.3,35,140,35,0,33,150
+Caramel Macchiato,grande,Soy,No,473,210,6,1.5,0,5,120,30,1,26,150
+Caramel Macchiato,grande,Coconut,No,473,200,8,7,0,5,130,32,0,29,150
+Iced Caramel Macchiato,grande,Nonfat,No,473,210,2,1.5,0,10,135,37,0,35,150
+Iced Caramel Macchiato,grande,2%,No,473,250,7,4.5,0.2,25,150,37,0,34,150
+Iced Caramel Macchiato,grande,Whole,No,473,280,11,6,0.3,35,140,37,0,34,150
+Iced Caramel Macchiato,grande,Soy,No,473,220,6,2,0,5,125,32,1,28,150
+Iced Caramel Macchiato,grande,Coconut,No,473,210,8,7,0,5,130,33,0,30,150
+Cinnamon Dolce Latte,grande,Nonfat,No,473,210,0.3,0.2,0,5,135,40,0,38,150
+Cinnamon Dolce Latte,grande,Nonfat,Yes,473,280,7,4.5,0.2,30,140,43,0,40,150
+Cinnamon Dolce Latte,grande,2%,No,473,260,6,3,0.2,25,150,40,0,38,150
+Cinnamon Dolce Latte,grande,2%,Yes,473,330,13,8,0.4,50,160,42,0,40,150
+Cinnamon Dolce Latte,grande,Whole,No,473,300,10,6,0.3,30,140,40,0,38,150
+Cinnamon Dolce Latte,grande,Whole,Yes,473,370,17,10,0.5,60,150,42,0,40,150
+Cinnamon Dolce Latte,grande,Soy,No,473,220,5,0.5,0,0,120,34,1,30,150
+Cinnamon Dolce Latte,grande,Soy,Yes,473,300,12,5,0.2,25,125,37,1,32,150
+Cinnamon Dolce Latte,grande,Coconut,No,473,210,7,7,0,0,140,36,0,33,150
+Cinnamon Dolce Latte,grande,Coconut,Yes,473,290,14,11,0.2,25,150,38,0,36,150
+Flat White,grande,Nonfat,No,473,130,0.3,0.2,0,5,150,19,0,17,195
+Flat White,grande,2%,No,473,180,7,4.5,0.3,30,160,18,0,17,195
+Flat White,grande,Whole,No,473,220,11,7,0.3,35,150,18,0,17,195
+Flat White,grande,Soy,No,473,150,5,0.5,0,0,130,13,1,8,195
+Flat White,grande,Coconut,No,473,130,8,7,0,0,140,14,0,11,195
+Latte Macchiato,grande,Nonfat,No,473,130,0.3,0.2,0,5,150,19,0,17,225
+Latte Macchiato,grande,2%,No,473,190,7,4.5,0.3,30,160,19,0,17,225
+Latte Macchiato,grande,Whole,No,473,220,11,6,0.3,35,150,19,0,17,225
+Latte Macchiato,grande,Soy,No,473,140,5,0.5,0,0,125,13,1,8,225
+Latte Macchiato,grande,Coconut,No,473,130,8,7,0,0,140,14,0,11,225
+Skinny Cinnamon Dolce Latte,grande,Nonfat,No,473,120,0.3,0.2,0,5,160,19,0,16,150
+Iced Skinny Cinnamon Dolce Latte,grande,Nonfat,No,473,80,0.2,0.1,0,5,105,12,0,10,150
+Skinny Mocha,grande,Nonfat,No,473,160,1.5,1,0.1,5,140,24,4,15,150
+Iced Skinny Mocha,grande,Nonfat,No,473,120,1.5,1,0.1,5,95,17,4,8,150
+Starbucks Doubleshot on ice,grande,Nonfat,No,473,90,0,0,0,0,35,20,0,18,225
+Starbucks Doubleshot on ice,grande,2%,No,473,100,1,1,0.1,5,40,20,0,18,225
+Starbucks Doubleshot on ice,grande,Whole,No,473,110,2,1,0.1,5,35,20,0,18,225
+Starbucks Doubleshot on ice,grande,Soy,No,473,100,1,0.1,0,0,35,19,0,16,225
+Starbucks Doubleshot on ice,grande,Coconut,No,473,90,1.5,1.5,0,0,35,19,0,17,225
+White Chocolate Mocha,grande,Nonfat,No,473,350,6,4.5,0,10,230,61,0,58,150
+White Chocolate Mocha,grande,Nonfat,Yes,473,420,13,9,0.2,35,240,63,0,60,150
+White Chocolate Mocha,grande,2%,No,473,400,11,7,0.2,30,240,60,0,58,150
+White Chocolate Mocha,grande,2%,Yes,473,470,18,12,0.4,55,250,62,0,59,150
+White Chocolate Mocha,grande,Whole,No,473,430,15,10,0.3,35,230,60,0,58,150
+White Chocolate Mocha,grande,Whole,Yes,473,500,22,14,0.5,60,240,62,0,59,150
+White Chocolate Mocha,grande,Soy,No,473,360,10,5,0,5,210,55,1,51,150
+White Chocolate Mocha,grande,Soy,Yes,473,430,17,10,0.2,30,220,57,1,52,150
+White Chocolate Mocha,grande,Coconut,No,473,350,12,11,0,5,230,56,0,54,150
+White Chocolate Mocha,grande,Coconut,Yes,473,420,19,15,0.2,30,230,58,0,56,150
+Iced White Chocolate Mocha,grande,Nonfat,No,473,310,6,4.5,0,10,170,54,0,52,150
+Iced White Chocolate Mocha,grande,Nonfat,Yes,473,420,17,12,0.3,50,190,58,0,55,150
+Iced White Chocolate Mocha,grande,2%,No,473,330,9,6,0.1,20,180,54,0,52,150
+Iced White Chocolate Mocha,grande,2%,Yes,473,450,20,13,0.4,60,200,57,0,54,150
+Iced White Chocolate Mocha,grande,Whole,No,473,350,11,8,0.2,20,180,54,0,52,150
+Iced White Chocolate Mocha,grande,Whole,Yes,473,470,22,15,0.5,65,190,57,0,54,150
+Iced White Chocolate Mocha,grande,Soy,No,473,320,8,5,0,5,170,51,1,48,150
+Iced White Chocolate Mocha,grande,Soy,Yes,473,430,19,12,0.3,45,180,55,1,50,150
+Iced White Chocolate Mocha,grande,Coconut,No,473,310,9,8,0,5,170,52,0,49,150
+Iced White Chocolate Mocha,grande,Coconut,Yes,473,420,20,15,0.3,45,180,55,0,52,150
+Iced Black tea,grande,None,No,473,80,0,0,0,0,10,20,0,20,30
+Iced Black tea Lemonade,grande,None,No,473,90,0,0,0,0,5,24,0,24,25
+Chai tea Latte,grande,Nonfat,No,473,210,0.2,0.1,0,5,10,45,0,43,95
+Chai tea Latte,grande,2%,No,473,240,4.5,2,0.1,20,115,45,0,42,95
+Chai tea Latte,grande,Whole,No,473,270,7,4,0.2,20,105,45,0,42,95
+Chai tea Latte,grande,Soy,No,473,220,3.5,0.4,0,0,90,41,1,37,95
+Chai tea Latte,grande,Coconut,No,473,210,4.5,4.5,0,0,95,41,0,39,95
+Iced Chai Tea Latte,grande,Nonfat,No,473,200,0.2,0.1,0,5,100,44,0,42,95
+Iced Chai Tea Latte,grande,2%,No,473,240,4,2,0.1,15,110,44,0,42,95
+Iced Chai Tea Latte,grande,Whole,No,473,260,7,4,0.2,20,105,44,0,42,95
+Iced Chai Tea Latte,grande,Soy,No,473,220,3.5,0.4,0,0,90,41,1,37,95
+Iced Chai Tea Latte,grande,Coconut,No,473,200,4.5,4.5,0,0,95,41,0,38,95
+Earl Grey Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,40
+Emperor's Clouds and Mist Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,25
+English Breakfast Black Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,40
+English Breakfast Black Tea Latte,grande,Nonfat,No,473,150,0.2,0.1,0,5,95,30,0,30,40
+English Breakfast Black Tea Latte,grande,2%,No,473,180,4,2.5,0.2,15,105,30,0,30,40
+English Breakfast Black Tea Latte,grande,Whole,No,473,210,7,4,0.2,20,95,30,0,30,40
+English Breakfast Black Tea Latte,grande,Soy,No,473,160,3,0.4,0,0,80,26,1,24,40
+English Breakfast Black Tea Latte,grande,Coconut,No,473,150,4.5,4.5,0,0,90,27,0,26,40
+Green Tea Latte,grande,Nonfat,No,473,190,0.4,0.2,0,5,140,34,1,33,80
+Green Tea Latte,grande,2%,No,473,240,7,4.5,0.3,25,160,34,1,32,80
+Green Tea Latte,grande,Whole,No,473,280,11,6,0.3,35,150,34,1,32,80
+Green Tea Latte,grande,Soy,No,473,210,6,0.5,0,0,130,28,3,24,80
+Green Tea Latte,grande,Coconut,No,473,190,8,7,0,0,135,29,1,27,80
+Iced Green Tea Latte,grande,Nonfat,No,473,170,0.4,0.2,0,5,130,32,1,31,80
+Iced Green Tea Latte,grande,2%,No,473,220,6,3.5,0.2,25,140,31,1,30,80
+Iced Green Tea Latte,grande,Whole,No,473,250,10,5,0.3,30,130,31,1,30,80
+Iced Green Tea Latte,grande,Soy,No,473,190,5,0.5,0,0,115,27,2,23,80
+Iced Green Tea Latte,grande,Coconut,No,473,170,7,6,0,0,120,27,1,25,80
+Iced Green Tea,grande,None,No,473,80,0,0,0,0,10,20,0,20,30
+Iced Green Tea Lemonade,grande,None,No,473,120,0,0,0,0,5,32,0,32,30
+Jade Citrus Mint Brewed tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,40
+London Fog Tea Latte,grande,Nonfat,No,473,150,0.2,0.1,0,5,95,30,0,30,40
+London Fog Tea Latte,grande,2%,No,473,180,4,2.5,02,15,105,30,0,30,40
+London Fog Tea Latte,grande,Whole,No,473,210,7,4,0.2,20,95,30,0,30,40
+London Fog Tea Latte,grande,Soy,No,473,160,3,0.4,0,0,80,26,1,24,40
+London Fog Tea Latte,grande,Coconut,No,473,150,4.5,4.5,0,0,90,27,0,26,40
+Iced Mango Black Tea,grande,None,No,473,80,0.2,0,0,0,10,19,0,19,30
+Iced Mango Black Tea Lemonade,grande,None,No,473,120,0.2,0,0,0,10,31,0,31,30
+Mint Majesty Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,0
+Oprah Chai Herbal Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,0
+Oprah Cinnamon Chai Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,25
+Oprah Cinnamon Chai Latte,grande,Nonfat,No,473,170,0.2,0.1,0,5,90,33,0,31,50
+Oprah Cinnamon Chai Latte,grande,2%,No,473,200,4,2.5,0.2,15,100,33,0,31,50
+Oprah Cinnamon Chai Latte,grande,Whole,No,473,220,7,4,0.2,20,95,33,0,31,50
+Oprah Cinnamon Chai Latte,grande,Soy,No,473,170,3,0.4,0,0,80,29,1,25,50
+Oprah Cinnamon Chai Latte,grande,Coconut,No,473,170,4.5,4.5,0,0,90,30,0,28,50
+Iced Oprah Cinnamon Chai Latte,grande,Nonfat,No,473,170,0.2,0.1,0,5,95,33,0,31,50
+Iced Oprah Cinnamon Chai Latte,grande,2%,No,473,200,4,2.5,0.2,15,105,33,0,31,50
+Iced Oprah Cinnamon Chai Latte,grande,Whole,No,473,220,7,4,0.2,20,95,33,0,31,50
+Iced Oprah Cinnamon Chai Latte,grande,Soy,No,473,180,3.5,0.4,0,0,85,29,1,26,50
+Iced Oprah Cinnamon Chai Latte,grande,Coconut,No,473,170,4.5,4.5,0,0,90,30,0,27,50
+Passion Tango Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,0
+Iced Passion Tango Tea,grande,None,No,473,80,0,0,0,0,10,20,0,20,0
+Iced Passion Tango Tea Lemonade,grande,None,No,473,120,0,0,0,0,5,32,0,32,0
+Peach Iced Green Tea,grande,None,No,473,80,0.2,0,0,0,0,20,0,20,30
+Peach Iced Green Tea Lemonade,grande,None,No,473,130,0.2,0,0,0,1,33,0,32,30
+Peach Tranquility Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,0
+Youthberry Brewed Tea,grande,None,No,473,0,0,0,0,0,0,0,0,0,25
+Cool Lime Starbucks Refreshers,grande,None,No,473,70,0,0,0,0,2,19,0,18,55
+Very Berry Hibiscus Starbucks Refreshers,grande,None,No,473,90,0.1,0,0,0,3,22,1,20,55
+Chocolate Smoothie,grande,Nonfat,No,473,300,2.5,1.5,0,5,160,53,8,34,20
+Chocolate Smoothie,grande,2%,No,473,320,5,3,0.1,15,170,53,8,34,20
+Chocolate Smoothie,grande,Whole,No,473,340,7,4,0.1,15,160,53,8,34,20
+Chocolate Smoothie,grande,Soy,No,473,310,4.5,1.5,0,5,150,51,9,31,20
+Chocolate Smoothie,grande,Coconut,No,473,290,5,4,0,5,150,51,8,32,20
+Orange Mango Smoothie,grande,Nonfat,No,473,260,1,0.3,0,5,120,54,6,37,0
+Orange Mango Smoothie,grande,2%,No,473,270,1.5,0.5,0,5,125,53,6,37,0
+Orange Mango Smoothie,grande,Whole,No,473,280,2.5,1,0,5,120,53,6,37,0
+Orange Mango Smoothie,grande,Soy,No,473,270,1.5,0.4,0,5,120,53,6,36,0
+Orange Mango Smoothie,grande,Coconut,No,473,260,1.5,1,0,5,120,53,6,36,0
+Strawberry Smoothie,grande,Nonfat,No,473,290,1,0.3,0,5,125,60,7,41,0
+Strawberry Smoothie,grande,2%,No,473,300,2,1,0,5,130,60,7,41,0
+Strawberry Smoothie,grande,Whole,No,473,300,2.5,1,0,10,125,60,7,41,0
+Strawberry Smoothie,grande,Soy,No,473,290,1.5,0.4,0,5,125,59,7,40,0
+Strawberry Smoothie,grande,Coconut,No,473,290,2,1,0,5,125,59,7,41,0
+Caffè Vanilla Frappuccino Blended,grande,Nonfat,No,473,290,0.1,0.1,0,0,220,69,0,67,95
+Caffè Vanilla Frappuccino Blended,grande,Nonfat,Yes,473,400,11,7,0.3,45,230,72,0,69,95
+Caffè Vanilla Frappuccino Blended,grande,2%,No,473,300,2,1,0.1,10,220,68,0,67,95
+Caffè Vanilla Frappuccino Blended,grande,2%,Yes,473,420,13,8,0.4,50,230,72,0,69,95
+Caffè Vanilla Frappuccino Blended,grande,Whole,No,473,310,3,2,0.1,10,220,68,0,67,95
+Caffè Vanilla Frappuccino Blended,grande,Whole,Yes,473,430,14,9,0.4,50,230,72,0,69,95
+Caffè Vanilla Frappuccino Blended,grande,Soy,No,473,290,1.5,0.2,0,0,210,67,1,64,95
+Caffè Vanilla Frappuccino Blended,grande,Soy,Yes,473,410,13,7,0.3,40,220,70,1,67,95
+Caffè Vanilla Frappuccino Blended,grande,Coconut,No,473,290,2,2,0,0,210,68,0,66,95
+Caffè Vanilla Frappuccino Blended,grande,Coconut,Yes,473,400,13,9,0.3,40,220,71,0,69,95
+Caramel Frappuccino Blended,grande,Nonfat,No,473,260,0.1,0.1,0,0,230,60,0,60,100
+Caramel Frappuccino Blended,grande,Nonfat,Yes,473,390,12,8,0.3,45,240,67,0,66,100
+Caramel Frappuccino Blended,grande,2%,No,473,270,2,1.5,0.1,10,230,60,0,60,100
+Caramel Frappuccino Blended,grande,2%,Yes,473,410,14,9,0.4,50,250,67,0,66,100
+Caramel Frappuccino Blended,grande,Whole,No,473,280,3.5,2,0.1,10,230,60,0,60,100
+Caramel Frappuccino Blended,grande,Whole,Yes,473,420,15,9,0.4,55,250,67,0,66,100
+Caramel Frappuccino Blended,grande,Soy,No,473,260,1.5,0.2,0,0,220,59,0,57,100
+Caramel Frappuccino Blended,grande,Soy,Yes,473,400,14,8,0.3,45,240,65,0,63,100
+Caramel Frappuccino Blended,grande,Coconut,No,473,260,2,2,0,0,220,59,0,58,100
+Caramel Frappuccino Blended,grande,Coconut,Yes,473,390,14,10,0.3,45,240,65,0,64,100
+Coffee Frappuccino Blended,grande,Nonfat,No,473,220,0.1,0.1,0,0,210,51,0,50,95
+Coffee Frappuccino Blended,grande,2%,No,473,230,2,1,0.1,10,220,50,0,50,95
+Coffee Frappuccino Blended,grande,Whole,No,473,240,3,2,0.1,10,220,50,0,50,95
+Coffee Frappuccino Blended,grande,Soy,No,473,220,1.5,0.2,0,0,210,49,0,47,95
+Coffee Frappuccino Blended,grande,Coconut,No,473,220,2,2,0,0,210,50,0,49,95
+Espresso Frappuccino Blended,grande,Nonfat,No,473,210,0.1,0,0,0,200,50,0,49,165
+Espresso Frappuccino Blended,grande,2%,No,473,220,1.5,0.5,0,5,210,50,0,48,165
+Espresso Frappuccino Blended,grande,Whole,No,473,230,2.5,1.5,0.1,5,200,50,0,48,165
+Espresso Frappuccino Blended,grande,Soy,No,473,220,1,0.1,0,0,200,49,0,47,165
+Espresso Frappuccino Blended,grande,Coconut,No,473,220,1.5,1.5,0,0,200,50,0,48,165
+Java Chip Frappuccino Blended,grande,Nonfat,No,473,320,4,3,0,0,250,68,2,63,110
+Java Chip Frappuccino Blended,grande,Nonfat,Yes,473,440,15,10,0.4,45,260,72,2,67,110
+Java Chip Frappuccino Blended,grande,2%,No,473,340,6,4.5,0.1,10,260,58,2,63,110
+Java Chip Frappuccino Blended,grande,2%,Yes,473,460,17,11,0.4,50,270,72,2,66,110
+Java Chip Frappuccino Blended,grande,Whole,No,473,350,7,5,0.1,10,250,68,2,63,110
+Java Chip Frappuccino Blended,grande,Whole,Yes,473,470,18,12,0.5,50,260,72,2,66,110
+Java Chip Frappuccino Blended,grande,Soy,No,473,330,6,3.5,0,0,250,66,3,61,110
+Java Chip Frappuccino Blended,grande,Soy,Yes,473,450,17,10,0.4,40,260,71,3,64,110
+Java Chip Frappuccino Blended,grande,Coconut,No,473,320,6,5,0,0,250,66,2,61,110
+Java Chip Frappuccino Blended,grande,Coconut,Yes,473,440,17,12,0.4,40,260,71,3,66,110
+Iced Caffè Mocha,grande,Nonfat,No,473,270,1,0.5,0,0,230,61,1,59,110
+Iced Caffè Mocha,grande,Nonfat,Yes,473,390,12,8,0.3,45,240,65,1,61,110
+Iced Caffè Mocha,grande,2%,No,473,290,3,1.5,0.1,10,230,61,1,58,110
+Iced Caffè Mocha,grande,2%,Yes,473,400,14,9,0.4,50,240,65,1,61,110
+Iced Caffè Mocha,grande,Whole,No,473,300,4,2.5,0.1,10,230,61,1,58,110
+Iced Caffè Mocha,grande,Whole,Yes,473,410,15,9,0.4,50,240,65,1,61,110
+Iced Caffè Mocha,grande,Soy,No,473,280,2.5,0.5,0,0,220,60,2,56,110
+Iced Caffè Mocha,grande,Soy,Yes,473,390,14,8,0.3,40,230,63,2,58,110
+Iced Caffè Mocha,grande,Coconut,No,473,270,3,2.5,0,0,220,60,1,57,110
+Iced Caffè Mocha,grande,Coconut,Yes,473,390,14,9,0.3,40,230,63,1,60,110
+Caffè Vanilla Frappuccino Light,grande,Nonfat,No,473,190,0.1,0.1,0,0,210,43,0,41,95
+Caramel Frappuccino Light,grande,Nonfat,No,473,150,0.1,0.1,0,0,200,33,0,32,90
+Coffee Frappuccino Light,grande,Nonfat,No,473,120,0.1,0.1,0,0,210,26,0,26,95
+Espresso Frappuccino Light,grande,Nonfat,No,473,120,0.1,0,0,0,190,26,0,24,155
+Java Chip Light Frappuccino,grande,Nonfat,No,473,230,4,3,0,0,250,43,2,39,110
+Mocha Light Frappuccino,grande,Nonfat,No,473,160,1,0.5,0,0,200,33,1,30,95
+Blended Strawberry Lemonade,grande,None,No,473,200,0.1,0,0,0,160,52,1,50,0
+Chai Crème Frappuccino Blended,grande,Nonfat,No,473,210,0.1,0.1,0,5,210,49,0,48,40
+Chai Crème Frappuccino Blended,grande,Nonfat,Yes,473,330,11,7,0.3,45,220,53,0,50,40
+Chai Crème Frappuccino Blended,grande,2%,No,473,230,2.5,1.5,0.1,10,220,49,0,48,40
+Chai Crème Frappuccino Blended,grande,2%,Yes,473,350,14,8,0.4,50,230,52,0,50,40
+Chai Crème Frappuccino Blended,grande,Whole,No,473,250,4,2.5,0.1,15,210,49,0,48,40
+Chai Crème Frappuccino Blended,grande,Whole,Yes,473,360,15,9,0.5,55,220,52,0,50,40
+Chai Crème Frappuccino Blended,grande,Soy,No,473,220,2,0.3,0,0,210,47,1,45,40
+Chai Crème Frappuccino Blended,grande,Soy,Yes,473,340,13,7,0.3,40,220,50,1,47,40
+Chai Crème Frappuccino Blended,grande,Coconut,No,473,210,2.5,2.5,0,0,210,47,0,46,40
+Chai Crème Frappuccino Blended,grande,Coconut,Yes,473,330,14,10,0.3,40,220,50,0,49,40
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Nonfat,No,473,270,4,3,0,5,250,53,2,49,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Nonfat,Yes,473,390,15,10,0.4,45,270,58,2,52,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,2%,No,473,290,7,5,0.1,10,260,53,2,49,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,2%,Yes,473,410,18,12,0.5,50,270,57,2,52,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Whole,No,473,300,8,6,0.2,15,260,53,2,49,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Whole,Yes,473,420,20,13,0.5,55,270,57,2,52,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Soy,No,473,270,6,3.5,0,0,250,51,3,45,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Soy,Yes,473,400,17,10,0.4,40,260,55,3,49,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Coconut,No,473,270,7,6,0,0,250,51,2,46,15
+Double Chocolaty Chip Crème Frappuccino Blended,grande,Coconut,Yes,473,390,18,13,0.4,40,260,56,3,51,15
+Green Tea Crème Frappuccino Blended,grande,Nonfat,No,473,280,0.3,0.1,0,5,220,64,1,63,70
+Green Tea Crème Frappuccino Blended,grande,Nonfat,Yes,473,400,11,7,0.3,45,230,68,1,65,70
+Green Tea Crème Frappuccino Blended,grande,2%,No,473,300,3,1.5,0.1,10,230,64,1,63,70
+Green Tea Crème Frappuccino Blended,grande,2%,Yes,473,420,17,9,0.4,50,240,68,1,65,70
+Green Tea Crème Frappuccino Blended,grande,Whole,No,473,320,4.5,2.5,0.1,15,220,64,1,63,70
+Green Tea Crème Frappuccino Blended,grande,Whole,Yes,473,430,16,9,0.5,55,230,68,1,65,70
+Green Tea Crème Frappuccino Blended,grande,Soy,No,473,290,2.5,0.3,0,0,220,62,2,60,70
+Green Tea Crème Frappuccino Blended,grande,Soy,Yes,473,400,13,7,0.3,40,230,65,2,62,70
+Green Tea Crème Frappuccino Blended,grande,Coconut,No,473,280,3,3,0,0,220,62,1,61,70
+Green Tea Crème Frappuccino Blended,grande,Coconut,Yes,473,390,14,10,0.3,40,230,66,1,64,70
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Nonfat,No,473,190,0.1,0.1,0,0,180,42,0,41,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Nonfat,Yes,473,300,11,7,0.3,45,200,45,0,44,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,2%,No,473,200,2,1.5,0.1,10,190,42,0,41,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,2%,Yes,473,320,13,8,0.4,50,200,45,0,44,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Whole,No,473,220,3.5,2,0.1,10,180,42,0,41,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Whole,Yes,473,330,15,9,0.4,50,200,45,0,44,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Soy,No,473,190,2,0.2,0,0,180,40,0,38,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Soy,Yes,473,310,13,7,0.3,40,190,43,0,41,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Coconut,No,473,190,2.5,2.5,0,0,180,40,0,39,25
+Oprah Cinnamon Chai Crème Frappuccino Blended,grande,Coconut,Yes,473,300,14,9,0.3,40,190,43,0,42,25
+Strawberries & Crème Frappuccino Blended,grande,Nonfat,No,473,230,0.2,0.1,0,0,200,53,0,52,0
+Strawberries & Crème Frappuccino Blended,grande,Nonfat,Yes,473,340,11,7,0.3,45,210,56,0,54,0
+Strawberries & Crème Frappuccino Blended,grande,2%,No,473,250,2.5,1.5,0.1,10,200,53,0,51,0
+Strawberries & Crème Frappuccino Blended,grande,2%,Yes,473,360,14,8,0.4,50,210,56,0,54,0
+Strawberries & Crème Frappuccino Blended,grande,Whole,No,473,260,4,2,0.1,10,200,53,0,51,0
+Strawberries & Crème Frappuccino Blended,grande,Whole,Yes,473,370,15,9,0.4,55,210,56,0,54,0
+Strawberries & Crème Frappuccino Blended,grande,Soy,No,473,240,2,0.2,0,0,190,51,1,49,0
+Strawberries & Crème Frappuccino Blended,grande,Soy,Yes,473,350,13,7,0.3,40,200,54,1,51,0
+Strawberries & Crème Frappuccino Blended,grande,Coconut,No,473,230,2.5,2.5,0,0,190,51,0,49,0
+Strawberries & Crème Frappuccino Blended,grande,Coconut,Yes,473,340,14,9,0.3,40,200,54,0,53,0
+Vanilla Bean Crème Frappuccino Blended,grande,Nonfat,No,473,240,0.1,0.1,0,8,230,56,0,55,0
+Vanilla Bean Crème Frappuccino Blended,grande,Nonfat,Yes,473,360,11,7,0.3,45,240,60,0,57,0
+Vanilla Bean Crème Frappuccino Blended,grande,2%,No,473,270,3,1.5,0.1,10,240,56,0,55,0
+Vanilla Bean Crème Frappuccino Blended,grande,2%,Yes,473,380,14,8,0.4,55,250,59,0,57,0
+Vanilla Bean Crème Frappuccino Blended,grande,Whole,No,473,280,4.5,2.5,0.1,15,230,56,0,55,0
+Vanilla Bean Crème Frappuccino Blended,grande,Whole,Yes,473,400,16,10,0.5,55,240,59,0,57,0
+Vanilla Bean Crème Frappuccino Blended,grande,Soy,No,473,250,2.5,0.3,0,0,220,54,1,51,0
+Vanilla Bean Crème Frappuccino Blended,grande,Soy,Yes,473,370,13,7,0.3,40,230,57,1,54,0
+Vanilla Bean Crème Frappuccino Blended,grande,Coconut,No,473,240,3,3,0,0,220,54,0,52,0
+Vanilla Bean Crème Frappuccino Blended,grande,Coconut,Yes,473,360,14,10,0.3,40,240,57,0,56,0
+Caramel Apple Spice,grande,None,No,473,280,0,0,0,0,20,70,0,65,0
+Caramel Apple Spice,grande,None,Yes,473,380,8,5,0.2,30,35,76,0,71,0
+Hot Chocolate,grande,Nonfat,No,473,270,2.5,1.5,0,5,140,47,4,41,25
+Hot Chocolate,grande,Nonfat,Yes,473,350,10,6,0.2,35,150,51,4,43,25
+Hot Chocolate,grande,2%,No,473,320,9,6,0.3,25,160,47,4,41,25
+Hot Chocolate,grande,2%,Yes,473,400,16,10,0.5,55,170,50,4,43,25
+Hot Chocolate,grande,Whole,No,473,360,13,8,0.3,35,150,47,4,41,25
+Hot Chocolate,grande,Whole,Yes,473,440,20,12,0.5,60,150,50,4,43,25
+Hot Chocolate,grande,Soy,No,473,280,8,2,0,0,125,41,5,32,25
+Hot Chocolate,grande,Soy,Yes,473,360,15,7,0.2,25,130,44,5,35,25
+Hot Chocolate,grande,Coconut,No,473,270,10,9,0,0,140,42,4,35,25
+Hot Chocolate,grande,Coconut,Yes,473,350,17,13,0.2,25,150,46,4,38,30
+Lemonade,grande,None,No,473,110,0,0,0,0,1,29,0,21,0
+Skinny Hot Chocolate,grande,None,No,473,170,1.5,1,0.1,5,160,24,4,17,0
+White Hot Chocolate,grande,Nonfat,No,473,360,6,5,0,10,250,61,0,61,0
+White Hot Chocolate,grande,Nonfat,Yes,473,430,13,9,0.2,40,260,63,0,62,0
+White Hot Chocolate,grande,2%,No,473,410,12,8,0.2,30,270,61,0,60,0
+White Hot Chocolate,grande,2%,Yes,473,480,19,12,0.4,60,270,63,0,62,0
+White Hot Chocolate,grande,Whole,No,473,450,17,11,0.3,40,250,61,0,60,0
+White Hot Chocolate,grande,Whole,Yes,473,520,24,15,0.5,65,260,63,0,62,0
+White Hot Chocolate,grande,Soy,No,473,370,11,5,0,5,230,55,1,52,0
+White Hot Chocolate,grande,Soy,Yes,473,440,18,10,0.2,30,240,57,1,53,0
+White Hot Chocolate,grande,Coconut,No,473,360,13,12,0,5,250,56,0,55,0
+White Hot Chocolate,grande,Coconut,Yes,473,430,20,16,0.2,30,250,58,0,57,0

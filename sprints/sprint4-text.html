@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprint 4: Text as data | DCDA 40833 Senior Capstone</title>
+  <meta name="description" content="Sprint 4: Text as data for DCDA 40833, the Digital Culture and Data Analytics senior capstone at TCU.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/course.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <section class="name"><a href="../index.html">DCDA 40833 <strong>Capstone</strong></a></section>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../start.html">Before Class</a></li>
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="../index.html#sprints" class="active">Sprints</a></li>
+          <li><a href="../portfolio.html">Portfolio</a></li>
+          <li><a href="../project.html">Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="course-hero">
+    <div class="course-hero-content">
+      <span class="course-code">SPRINT 4</span>
+      <h1>Text as Data</h1>
+      <p class="course-meta"><span>February 16 and 18</span><span>You versus the model</span></p>
+    </div>
+  </div>
+
+  <nav class="course-nav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#brief">The brief</a></li>
+        <li><a href="#prep">Before Tuesday</a></li>
+        <li><a href="#tuesday">Tuesday</a></li>
+        <li><a href="#thursday">Thursday</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="content course-content">
+    <div class="container">
+
+      <section id="brief" class="course-section">
+        <h2>The brief</h2>
+        <p class="lead">Label a set of texts yourself, ask an AI to label the same ones, and find out where the two of you disagree and why.</p>
+        <p>Researchers and companies use AI to sort thousands of reviews, posts, and comments by topic or feeling. Before you trust that, you need to know how well it matches a careful human reader. This week you are the careful human reader.</p>
+        <div class="course-info-grid">
+          <div class="info-card"><h4>Classification</h4><p>Sort texts into categories you define. Is this review about the food, the service, or the price?</p></div>
+          <div class="info-card"><h4>Sentiment</h4><p>Judge the feeling. Is it positive, negative, or mixed? Sincere or sarcastic?</p></div>
+        </div>
+      </section>
+
+      <section id="prep" class="course-section">
+        <h2>Before Tuesday</h2>
+        <p>Bring about 40 short texts you care about, in a spreadsheet with one text per row. A few sentences each is plenty. They work best when they come from two groups you can compare, such as two decades, two authors, or two products.</p>
+        <div class="course-info-grid">
+          <div class="info-card"><h4>Where to look</h4>        <ul>
+          <li><a href="https://www.gutenberg.org/">Project Gutenberg</a>: books, poems, letters</li>
+          <li><a href="https://www.presidency.ucsb.edu/">The American Presidency Project</a>: speeches and statements</li>
+          <li><a href="https://www.loc.gov/collections/chronicling-america/">Chronicling America</a>: historic newspapers</li>
+          <li><a href="https://www.kaggle.com/datasets">Kaggle</a>: reviews, headlines, comments</li>
+        </ul>
+</div>
+          <div class="info-card"><h4>What to avoid</h4>        <ul>
+          <li>Private messages, or anything posted to a closed group.</li>
+          <li>Names or details that identify someone who is not a public figure.</li>
+          <li>Whole copyrighted works on your public site. Show your analysis and short quotations.</li>
+        </ul>
+</div>
+        </div>
+        <p class="mt-2">Stuck? Email one of us by the Friday before. Finding text you care about is the hardest part of this sprint.</p>
+      </section>
+
+      <section id="tuesday" class="course-section">
+        <h2>Tuesday: hand first, then build</h2>
+        <h3>By hand</h3>
+        <ol>
+          <li>Write a prediction: how will your two groups differ?</li>
+          <li>Write your categories, with a one-sentence rule for each. Two to four categories is enough.</li>
+          <li>Label 20 texts yourself, without AI.</li>
+          <li>Trade with a partner. They label the same 20 using only your written rules. Where you two disagree, check whether your rule is unclear, and fix it if it is.</li>
+        </ol>
+        <h3>With AI</h3>
+        <ol>
+          <li><strong>Zero-shot:</strong> give the model your categories and rules, with no examples, and have it label the same 20 texts.</li>
+          <li><strong>Few-shot:</strong> start a new chat. This time add three or four labeled examples that are <em>not</em> among the 20.</li>
+          <li>Count how often each version agrees with your labels. Keep both sets.</li>
+          <li>Use the better version on your full set, and check your prediction.</li>
+        </ol>
+        <div class="schedule-table-wrapper"><table class="schedule-table">
+          <thead><tr><th>Compare</th><th>Agreed, out of 20</th></tr></thead>
+          <tbody>
+            <tr><td>You and your partner</td><td>___</td></tr>
+            <tr><td>You and the model, zero-shot</td><td>___</td></tr>
+            <tr><td>You and the model, few-shot</td><td>___</td></tr>
+          </tbody>
+        </table></div>
+        <div class="callout"><strong>Why the first row matters.</strong> If two people agree on only 15 of 20, do not expect a model to do much better. The disagreement may be in the texts themselves.</div>
+      </section>
+
+      <section id="thursday" class="course-section">
+        <h2>Thursday: show and critique</h2>
+        <p>Three minutes, three things:</p>
+        <ol>
+          <li><strong>One finding:</strong> what differs between your groups, or how closely the model matched you.</li>
+          <li><strong>One passage:</strong> read aloud a text that you and the model labeled differently.</li>
+          <li><strong>One answer:</strong> what did counting miss?</li>
+        </ol>
+      </section>
+
+      <section id="portfolio" class="course-section">
+        <h2>For your portfolio</h2>
+        <p>Add your categories and rules, your agreement table, one chart or figure, and the passage that best shows the limits of the method. Include the prompt you used.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <h4>Course</h4>
+        <p>DCDA 40833: Senior Capstone<br>Digital Culture and Data Analytics<br>Texas Christian University, Spring 2027</p>
+      </div>
+      <div>
+        <h4>Instructors</h4>
+        <p>Hannah Jorgensen, English<br>Sean Crotty, Geography<br><a href="mailto:sean.crotty@tcu.edu">sean.crotty@tcu.edu</a></p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul class="footer-links">
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="https://tcu-dcda.github.io/DCDA40833_SP26/">Spring 2026 course site</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">Some materials are adapted from the Spring 2026 course by Curt Rode and Sean Crotty.</div>
+    </div>
+  </footer>
+</body>
+</html>

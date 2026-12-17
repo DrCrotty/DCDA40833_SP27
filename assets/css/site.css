@@ -1,0 +1,84 @@
+/*
+  DCDA 40833 site styles.
+  base.css and course.css are copies of the stylesheets on Sean Crotty's
+  academic site. Put changes for this course here and leave those two alone,
+  so that they stay easy to compare with the originals.
+*/
+
+/* The main menu already sticks to the top, so the page menu scrolls away. */
+.course-nav { position: static; }
+.course-section { scroll-margin-top: 80px; }
+.lead { font-size: 1.25rem; line-height: 1.5; }
+
+.draft-note {
+  background: #fff3cd;
+  border-radius: 8px;
+  color: #5c4a00;
+  font-size: 0.95rem;
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.callout {
+  background: #f7f3fb;
+  border-left: 4px solid var(--color-primary);
+  border-radius: 0 8px 8px 0;
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+}
+
+.due-tag {
+  background: var(--color-primary);
+  border-radius: 999px;
+  color: white;
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.25rem;
+  padding: 0.1rem 0.6rem;
+}
+
+code {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+  padding: 0.1em 0.35em;
+}
+
+.schedule-table td { vertical-align: top; }
+.schedule-table-wrapper { margin-bottom: 1.5rem; }
+.btn { margin-bottom: 0.5rem; }
+
+/* Cards stretch to equal height, so pin their buttons to the bottom. */
+.resource-card { display: flex; flex-direction: column; }
+.resource-card .btn { margin-top: auto; }
+
+@media (max-width: 900px) {
+  .header { position: static; }
+  .course-section { scroll-margin-top: 1rem; }
+}
+
+/* On phones, each table row becomes a block instead of a wide table. */
+@media (max-width: 600px) {
+  .schedule-table thead { display: none; }
+  .schedule-table tr { border-bottom: 2px solid var(--color-border); display: block; padding: 0.75rem 0; }
+  .schedule-table td { border: 0; display: block; font-size: 1rem; padding: 0.25rem 0.5rem; }
+}
+
+/* Lists inside cards: plain bullets, no extra indent. */
+.content .info-card ul { list-style: disc; padding-left: 1.1rem; }
+.content .info-card ul li { margin-bottom: 0.35rem; padding-left: 0; }
+.content .info-card ul li::before { content: none; }
+
+/* Four cards read better as two rows of two than as three and one. */
+@media (min-width: 700px) {
+  .course-info-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr 1fr; }
+}
+
+/* Phones: center the banner details and spell out "Week" in the schedule. */
+.week-word { display: none; }
+@media (max-width: 768px) { .course-meta { align-items: center; } }
+@media (max-width: 600px) { .week-word { display: inline; } }

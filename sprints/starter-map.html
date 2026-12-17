@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story of Place: starter map</title>
+
+  <!--
+    SAFETY NET for Sprint 3 (Story of Place).
+    Use this only if your own map will not load. It works, and it is
+    deliberately plain: default pins, default basemap, no design.
+    It does NOT meet the sprint's design constraint as it stands.
+    Every visual decision is still yours to make.
+  -->
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    #map { height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // 1. Your places. Replace these with your own five to seven.
+    //    Find coordinates by right-clicking a spot in Google Maps.
+    //    Do not use a home address.
+    const places = [
+      { name: "Place one",   lat: 32.7098, lng: -97.3628, note: "Why this place is in the story." },
+      { name: "Place two",   lat: 32.7480, lng: -97.3570, note: "Why this place is in the story." },
+      { name: "Place three", lat: 32.7555, lng: -97.3308, note: "Why this place is in the story." }
+    ];
+
+    // 2. The map and its basemap.
+    const map = L.map("map");
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    // 3. One marker per place, with a popup.
+    const markers = places.map(function (p) {
+      return L.marker([p.lat, p.lng])
+        .addTo(map)
+        .bindPopup("<strong>" + p.name + "</strong><br>" + p.note);
+    });
+
+    // 4. Zoom the map to fit all of your places.
+    map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
+  </script>
+</body>
+</html>

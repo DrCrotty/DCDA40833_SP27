@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 1: Setup and portfolio v0 | DCDA 40833 Senior Capstone</title>
+  <meta name="description" content="Week 1: Setup and portfolio v0 for DCDA 40833, the Digital Culture and Data Analytics senior capstone at TCU.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/course.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <section class="name"><a href="../index.html">DCDA 40833 <strong>Capstone</strong></a></section>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../start.html">Before Class</a></li>
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="../index.html#sprints" class="active">Sprints</a></li>
+          <li><a href="../portfolio.html">Portfolio</a></li>
+          <li><a href="../project.html">Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="course-hero">
+    <div class="course-hero-content">
+      <span class="course-code">WEEK 1</span>
+      <h1>Setup and Portfolio v0</h1>
+      <p class="course-meta"><span>January 19 and 21</span></p>
+    </div>
+  </div>
+
+  <nav class="course-nav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#tuesday">Tuesday</a></li>
+        <li><a href="#thursday">Thursday</a></li>
+        <li><a href="#trouble">Troubleshooting</a></li>
+        <li><a href="#done">Finish line</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="content course-content">
+    <div class="container">
+
+      <section id="tuesday" class="course-section">
+        <h2>Tuesday: the default exercise</h2>
+        <p>Everyone gives their AI assistant the same one-line prompt, with nothing added. Then we put the results side by side.</p>
+        <div class="course-info-grid">
+          <div class="info-card"><h4>The question</h4><p>What do all of these have in common? Look at the layout, the colors, the type, the wording, and the order things appear in.</p></div>
+          <div class="info-card"><h4>Why we do it</h4><p>The overlap is the default. Once you can see it, you can decide when to keep it and when to leave it. Every sprint after this one asks you to make that decision on purpose.</p></div>
+        </div>
+        <p class="mt-2">We will also finish tool setup. Work through <a href="../start.html">Before Class</a> first so that this part is short.</p>
+      </section>
+
+      <section id="thursday" class="course-section">
+        <h2>Thursday: put v0 online</h2>
+        <p>By the end of class your portfolio is live at a real web address. Version 0 is supposed to be generic. Keep it, because in week 8 you will show it as the "before."</p>
+        <h3>Make the page</h3>
+        <ol>
+          <li>Ask your AI assistant for a one-page personal portfolio website in a single file named <code>index.html</code>. Use one sentence. Do not steer the design.</li>
+          <li>Read what it wrote about you. Remove anything that is not true, and anything you would not want public, such as your phone number or home address.</li>
+        </ol>
+        <h3>Create the repository</h3>
+        <ol>
+          <li>On <a href="https://github.com/new">github.com/new</a>, name the repository <code>dcda-portfolio</code>, set it to <strong>Public</strong>, and choose to add a README.</li>
+          <li>In GitHub Desktop, choose <strong>File &gt; Clone repository</strong>, pick <code>dcda-portfolio</code>, and choose a folder you will be able to find again.</li>
+          <li>Put <code>index.html</code> in that folder. Make a second copy inside a new folder named <code>v0</code>.</li>
+          <li>Back in GitHub Desktop, write a short summary, click <strong>Commit to main</strong>, then <strong>Push origin</strong>.</li>
+        </ol>
+        <h3>Turn on the website</h3>
+        <ol>
+          <li>On GitHub, open the repository and go to <strong>Settings &gt; Pages</strong>.</li>
+          <li>Under Source, choose <strong>Deploy from a branch</strong>. Pick <strong>main</strong> and <strong>/ (root)</strong>, then save.</li>
+          <li>Wait a few minutes and visit <code>https://yourusername.github.io/dcda-portfolio/</code>.</li>
+        </ol>
+      </section>
+
+      <section id="trouble" class="course-section">
+        <h2>If something breaks</h2>
+        <div class="course-info-grid">
+          <div class="info-card"><h4>The site will not load</h4>        <ul>
+          <li>Is the repository public?</li>
+          <li>Is <code>index.html</code> in the main folder and spelled exactly that way?</li>
+          <li>Has it been five minutes since you turned on Pages?</li>
+        </ul>
+</div>
+          <div class="info-card"><h4>My changes do not show up</h4>        <ul>
+          <li>Did you save the file?</li>
+          <li>Did you commit <em>and</em> push?</li>
+          <li>Reload without the cache: Ctrl+Shift+R on Windows, Cmd+Shift+R on a Mac.</li>
+        </ul>
+</div>
+          <div class="info-card"><h4>An image is missing</h4>        <ul>
+          <li>The filename has to match exactly, including capital letters.</li>
+          <li>The image has to be in the repository, and the path has to point to it.</li>
+        </ul>
+</div>
+        </div>
+      </section>
+
+      <section id="done" class="course-section">
+        <h2>You are done when</h2>
+        <ul>
+          <li>Your v0 site opens on someone else's phone.</li>
+          <li>A copy is saved in the <code>v0</code> folder.</li>
+          <li>You have submitted the link in D2L.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <h4>Course</h4>
+        <p>DCDA 40833: Senior Capstone<br>Digital Culture and Data Analytics<br>Texas Christian University, Spring 2027</p>
+      </div>
+      <div>
+        <h4>Instructors</h4>
+        <p>Hannah Jorgensen, English<br>Sean Crotty, Geography<br><a href="mailto:sean.crotty@tcu.edu">sean.crotty@tcu.edu</a></p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul class="footer-links">
+          <li><a href="../schedule.html">Schedule</a></li>
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="https://tcu-dcda.github.io/DCDA40833_SP26/">Spring 2026 course site</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">Some materials are adapted from the Spring 2026 course by Curt Rode and Sean Crotty.</div>
+    </div>
+  </footer>
+</body>
+</html>
