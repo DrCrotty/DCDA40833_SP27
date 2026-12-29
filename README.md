@@ -3,7 +3,7 @@
 Course website for the Digital Culture and Data Analytics senior capstone at TCU.
 Instructors: Hannah Jorgensen and Sean Crotty.
 
-**This repository is public.** Keep point values that are not final, instructor notes, answer keys, and anything about a student out of it.
+**This repository is public.** Keep these out of it: the classroom, office hours, office locations, point values, instructor notes, answer keys, and anything about a student. The room, office hours and grading scale go in the full syllabus on D2L. Leave `room` empty in `tools/schedule.json`, because it is written into the public calendar files.
 
 ## Editing a page
 
